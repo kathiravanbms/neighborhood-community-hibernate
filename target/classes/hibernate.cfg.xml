@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.dialect">org.hibernate.dialect.Oracle12cDialect</property>
+
+        <property name="hibernate.connection.driver_class">
+            oracle.jdbc.OracleDriver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:oracle:thin:@//localhost:1521/XEPDB1
+        </property>
+
+        <property name="hibernate.connection.username">system</property>
+        <property name="hibernate.connection.password">system</property>
+
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <property name="hibernate.current_session_context_class">thread</property>
+
+        <mapping class="com.kce.entity.Product"/>
+        <mapping class="com.kce.entity.Gardener"/>
+        <mapping class="com.kce.entity.PlotTask"/>
+
+    </session-factory>
+</hibernate-configuration>
