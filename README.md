@@ -19,3 +19,5 @@ This project is a Community Management System migrated from JDBC to Hibernate OR
 
 ## Purpose
 To demonstrate JDBC to Hibernate migration and ORM usage.
+## Output
+<img width="1529" height="825" alt="image" src="https://github.com/user-attachments/assets/a6134a00-31a3-43f2-93c3-cb3761bdf063" />
